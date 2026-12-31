@@ -6,6 +6,7 @@ Notion 원본: https://www.notion.so/ks-awesome/Personal-Study-b40ee451b3e84c078
 
 ## 날짜
 
+- [2026-12-31](./20261231/README.md)
 - [2026-12-30](./20261230/README.md)
 - [2026-12-29](./20261229/README.md)
 - [2026-12-28](./20261228/README.md)
